@@ -1,0 +1,34 @@
+/* Worksheet Study Arcade: compact touch-friendly learning, WCAG-aware contrast. */
+.arcade .page-heading h1{font-size:clamp(33px,6vw,53px)}
+.arcade-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.arcade-mode{display:grid;justify-items:start;gap:9px;text-align:left;background:linear-gradient(135deg,#282a51,#17253f);border:2px solid #5c6591;border-radius:18px;color:#f5f3ff;padding:19px;min-height:189px}
+.arcade-mode:hover,.arcade-mode:focus-visible{border-color:#a2f3d1}
+.arcade-mode strong{font-size:21px;line-height:1.16;letter-spacing:-.03em}
+.arcade-mode small{color:#cbd5eb;font-size:13px;line-height:1.45}
+.arcade-mode>span:last-child{font-size:12px;font-weight:950;color:#95fbd2;align-self:end}
+.arcade-symbol{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:#604994;color:#e9ddff;font-weight:950;font-size:24px}
+.arcade-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:18px 0}
+.arcade-summary>div{display:grid;gap:4px;text-align:center;border-radius:13px;padding:15px 8px;background:#1f2747;border:1px solid #525e82}
+.arcade-summary small{font-size:10px;font-weight:800;letter-spacing:.05em;color:#c5cee7}
+.arcade-summary strong{font-size:25px;color:#99f5d4}
+.arcade-response{max-width:830px;margin:15px auto;display:grid;gap:15px}
+.arcade-flash{min-height:235px;border:2px solid #8b82c6;background:linear-gradient(150deg,#353367,#192c4a);padding:27px 22px;display:flex;flex-direction:column;justify-content:center;text-align:center;border-radius:20px}
+.arcade-flash h2{font-size:clamp(23px,5vw,35px);line-height:1.3;letter-spacing:-.025em}
+.arcade-flash p{color:#e1e6f7;margin:8px 0}
+.arcade-actions{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.arcade-actions:has(>button:only-child){grid-template-columns:1fr}
+.arcade-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.arcade-choices .answer-option{font-size:15px;min-height:74px;overflow-wrap:anywhere}
+.arcade-steps{margin:10px 0;padding:16px 16px 16px 38px;background:#173e3b;border:1px solid #468b81;border-radius:14px;color:#e5fff5;line-height:1.9}
+.arcade-instruction,.arcade-hint{font-size:14px;color:#d6dcf4}
+.arcade .backbutton{width:auto;min-width:43px;padding:0 12px;font-size:13px;font-weight:850;white-space:nowrap}
+.arcade .report h2{font-size:28px}
+.arcade .report .result-score{font-size:58px}
+@media(max-width:580px){
+.arcade-grid{grid-template-columns:1fr}
+.arcade-mode{min-height:132px;padding:15px;gap:5px}
+.arcade-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+.arcade-flash{min-height:208px;padding:18px}
+.arcade-choices{grid-template-columns:1fr}
+.arcade-choices .answer-option{min-height:61px}
+}

@@ -1,0 +1,48 @@
+/* Dedicated, source-locked photographed assessment. Keep focus on question and answer. */
+.assessment{max-width:840px}
+.assessment .page-heading{max-width:760px}
+.assessment .page-heading h1{font-size:clamp(27px,4.5vw,39px);line-height:1.2}
+.assessment .subhead{margin-bottom:23px}
+.assessment-summary{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 23px}
+.assessment-summary span{border:1px solid #415b61;background:#203039;color:#d2e5e5;padding:8px 11px;border-radius:10px;font-size:12px;font-weight:700}
+.assessment-mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:17px 0 30px}
+.assessment-mode{min-height:104px;text-align:left;border:1px solid #58726f;border-radius:14px;background:#223740;color:#eff9f7;font-size:18px;font-weight:770;line-height:1.4;padding:20px;cursor:pointer}
+.assessment-mode:hover,.assessment-mode:focus-visible{border-color:#ace6d2;background:#2e4a4b}
+.assessment .guide-section>summary{min-height:82px}
+.assessment .guide-section>summary>span{display:grid;gap:7px}
+.assessment .guide-section>summary small,.assessment-source>small{font-size:11px;color:#a7e0ca;letter-spacing:.09em;font-weight:850}
+.assessment .guide-section>summary strong{font-size:15px;line-height:1.5}
+.assessment-key{line-height:1.65;color:#e8f0f5}
+.assessment-key>p{margin:0 0 12px}
+.assessment-key ul{margin:12px 0;padding-left:23px;line-height:1.7}
+.assessment-key li{margin:7px 0}
+.assessment-note{font-size:13px;line-height:1.65;color:#bfd1d9;padding:12px;border-left:3px solid #8cbaaf;background:#293c47;border-radius:0 9px 9px 0}
+.assessment-meter{display:flex;justify-content:space-between;gap:12px;color:#c6d4df;font-size:13px;font-weight:720;padding:6px 0 12px}
+.assessment-prompt{background:#21353b;border:1px solid #567b72;border-radius:18px;padding:25px;margin:23px 0}
+.assessment-prompt small{font-size:11px;color:#acdfcf;font-weight:850;letter-spacing:.09em}
+.assessment-prompt h1{font-size:clamp(21px,4.4vw,29px);letter-spacing:-.02em;line-height:1.45;margin:12px 0 0;font-weight:760}
+.assessment-input{background:#1b2934;border:1px solid #3f5562;border-radius:15px;padding:20px;display:grid;gap:13px}
+.assessment-input>p{color:#c4d6db;margin:0}
+.assessment-input label{font-weight:790;font-size:15px}
+.assessment-input textarea{font:inherit;font-size:16px;line-height:1.55;min-height:125px;width:100%;background:#111f29;border:1px solid #5d7480;border-radius:12px;color:#eef5f8;padding:15px;resize:vertical}
+.assessment-input .action{justify-self:start}
+.assessment-source{background:#213a38;border:1px solid #629789;border-radius:15px;padding:21px;margin:15px 0}
+.assessment-source>.assessment-key{margin-top:10px}
+.assessment-attempt{background:#21303b;border:1px solid #455d6e;border-radius:12px;padding:18px;margin:12px 0}
+.assessment-attempt strong{color:#abdccc;font-size:13px}
+.assessment-attempt p{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0}
+.assessment-actions{display:flex;gap:11px;flex-wrap:wrap;margin:18px 0}
+.assessment-actions .action{flex:1 1 180px}
+.assessment-feedback{color:#b4e6d2;font-weight:760}
+.assessment-score{font-size:52px;font-weight:800;letter-spacing:-.035em;color:#c2eddd;padding:16px 0}
+.assessment-score small{display:block;font-size:17px;color:#b7cbd5;letter-spacing:0}
+@media(max-width:600px){
+ .assessment-mode-grid{grid-template-columns:1fr}
+ .assessment-mode{min-height:76px;padding:16px}
+ .assessment-prompt{padding:19px;margin:17px 0}
+ .assessment-input{padding:16px}
+ .assessment-input .action{width:100%}
+ .assessment-meter{font-size:12px}
+ .assessment .guide-section>summary{padding:17px}
+ .assessment-source{padding:16px}
+}

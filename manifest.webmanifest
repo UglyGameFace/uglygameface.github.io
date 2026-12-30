@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "Price Drop Quest: Retail Academy",
+  "short_name": "Price Drop Quest",
+  "description": "Offline retail learning game for phone plans, protection, financing, Simplicity, perks and store math.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0c1b",
+  "theme_color": "#0a0c1b",
+  "orientation": "any",
+  "lang": "en-US",
+  "categories": [
+    "education",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
